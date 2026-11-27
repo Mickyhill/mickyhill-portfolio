@@ -50,8 +50,8 @@ const experience = [
     time: "Sept 2026 to Nov 2026",
     points: [
       "Passed the HNG 15 finalist grading.",
-      "Merged a frontend contribution to the Zedu team project (zedu-hng/zedu-fe PR #177).",
-      "Proposed the 'Mark as answered' thread feature, which the team adopted as its feature.",
+      "Merged a pull request to the Zedu team project, adding my entry to the Team Quetzal contributors page (zedu-hng/zedu-fe PR #177).",
+      "Proposed the 'Mark as answered' thread feature.",
     ],
     link: "https://github.com/zedu-hng/zedu-fe/pull/177",
   },
